@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1795717101 source:c:\codeblocks\dos\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+1795717101 >
+
+1795725859 source:/home/luna/Documents/DOS/main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
